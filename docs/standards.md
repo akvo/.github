@@ -2,7 +2,7 @@
 
 These rules make code easier to read and review, including code written by AI agents. They apply to Python and JS/TS repos.
 
-Checks live in [`akvo/composite-actions`](https://github.com/akvo/composite-actions) (`quality.yml`), and [`akvo/akvo-app-deploy`](https://github.com/akvo/akvo-app-deploy) picks the checks for each repo. This page explains the rules; it enforces nothing.
+Checks live in [`akvo/composite-actions`](https://github.com/akvo/composite-actions) (`quality.yml`). This page explains the rules; it enforces nothing.
 
 ## Decisions
 
@@ -50,8 +50,8 @@ These are starting values; they get stricter once we know where repos stand.
 |---|---|---|
 | Cyclomatic complexity | 10 | Each extra path through a function needs another test and more care to review. |
 | Nesting depth | 3 | Deep nesting hides which conditions apply to a line. |
-| Lines per function | 50 | A function you can read on one screen usually does one thing. |
-| Lines per module | 400 | Small modules are easier to find your way around and to review. |
+| Function length | 50 lines (Python: 50 statements) | A function you can read on one screen usually does one thing. |
+| Module length | 400 lines (JS/TS only; Python has no check yet) | Small modules are easier to find your way around and to review. |
 | Parameters | 5 | Many parameters suggest the function does too much or needs an object. |
 
 ## Pull requests
@@ -88,4 +88,4 @@ Every PR fills in four sections: **Why**, **What changed**, **How verified** and
 
 ## Accessibility
 
-User-facing web UI must conform to WCAG 2.1 Level AA. The rules for code are in [`akvo/akvo-skills`](https://github.com/akvo/akvo-skills/blob/main/standards/accessibility.md).
+User-facing web UI must conform to WCAG 2.1 Level AA.
