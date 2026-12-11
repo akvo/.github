@@ -8,4 +8,4 @@ Default community files for Akvo repos. GitHub shows these in any akvo repo that
 
 This repo must stay **public**: a private `.github` repo gives no defaults to public repos. It enforces nothing; checks run from [`akvo/composite-actions`](https://github.com/akvo/composite-actions).
 
-The PR template is a copy of the one new Akvo projects are generated with. Change both together, so they stay identical.
+Akvo's project generator puts this same PR template into every new project. When you change one, change the other so they stay identical.
